@@ -1,5 +1,4 @@
 # task-2-predictive-modeling
-# task-2-predictive-modeling
 
 Task 2 — Predictive Modeling Using Machine Learning.
 
