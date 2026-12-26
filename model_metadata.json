@@ -1,0 +1,18 @@
+{
+  "task": "Task 2 - Predictive Modeling Using Machine Learning",
+  "model_name": "lr_fe_model",
+  "artifact_file": "lr_fe_model.joblib",
+  "dataset_file": "sample_data_2.csv",
+  "estimator_type": "HistGradientBoostingClassifier",
+  "pipeline_steps": null,
+  "created_at_utc": "2026-12-26T18:25:23.082135+00:00",
+  "environment": {
+    "python_version": "3.12.10",
+    "scikit_learn_version": "1.10.0"
+  },
+  "metrics": {
+    "cv_roc_auc": null,
+    "test_roc_auc": null,
+    "decision_threshold": 0.5
+  }
+}
